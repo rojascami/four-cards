@@ -40,13 +40,17 @@ body {
   font-size: 25px;
 }
 .container .hero__description {
-  font-weight: 400;
+  font-weight: 300;
 }
 .container .card {
   text-align: start;
   border-radius: 1rem;
   padding: 1rem;
   background-color: var(--white);
+  box-shadow: 18px 5px 112px -46px rgba(42, 42, 42, 0.223);
+}
+.container .card h2 {
+  font-weight: 600;
 }
 .container .card:nth-of-type(2) {
   border-top: 5px solid var(--cyan);
@@ -63,7 +67,6 @@ body {
 .container .card__img {
   text-align: right;
   margin-top: 1rem;
-  box-shadow: 18px 5px 112px -46px rgba(42, 42, 42, 0.223);
 }
 .container .card__img svg {
   width: 8rem;
@@ -71,10 +74,41 @@ body {
 }
 @media (min-width: 1440px) {
   .container {
-    grid-template-rows: repeat(6, 1fr);
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: 1fr repeat(8, 11rem);
   }
   .container .hero {
-    grid-row: 1/-1;
-    grid-column: 1/2;
+    grid-column: 3/7;
+  }
+  .container .hero__description {
+    padding: 0 10rem;
+  }
+  .container .card {
+    padding: 0 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+  }
+  .container .card:nth-of-type(2) {
+    grid-row: 3/5;
+    grid-column: 2/4;
+  }
+  .container .card:nth-of-type(3) {
+    grid-row: 2/4;
+    grid-column: 4/6;
+  }
+  .container .card:nth-of-type(4) {
+    grid-row: 4/6;
+    grid-column: 4/6;
+  }
+  .container .card:nth-of-type(5) {
+    grid-column: 6/8;
+    grid-row: 3/5;
+  }
+  .container .card h2 {
+    margin-block-end: 0;
+  }
+  .container .card p {
+    margin-block-start: 0;
   }
 }/*# sourceMappingURL=styles.css.map */
